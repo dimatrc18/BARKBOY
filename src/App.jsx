@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import FullMenu from './FullMenu';
 import Careers from './Careers';
-
+import ReviewsMarquee from './components/ReviewsMarquee';
 import OurStory from './OurStory';
 import Booking from './Booking';
 import {
@@ -225,50 +225,9 @@ export default function App() {
             </div>
           </section>
 
-          {/* NEW FULL-WIDTH CTA SECTION replacing reviews */}
-          <section className="relative w-full h-[50vh] min-h-[500px] flex items-center justify-center overflow-hidden">
-            {/* Background Image */}
-            <div className="absolute inset-0 w-full h-full">
-              <img
-                src="/images/new-team-image-hero.webp"
-                alt="Our team"
-                className="w-full h-full object-cover object-center"
-              />
-              {/* Dark Overlay for better text legibility */}
-              <div className="absolute inset-0 bg-charcoal/30 backdrop-blur-[2px]"></div>
-            </div>
+          <ReviewsMarquee />
 
-            {/* Content Container */}
-            <div className="relative z-10 flex flex-col items-center text-center px-6">
-              <h2 className="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-8 leading-tight drop-shadow-xl">
-                Coffee worth <br className="hidden sm:block" /> slowing down for
-              </h2>
-
-              {/* Social Proof Pill Container */}
-              <div className="flex items-center gap-4 bg-charcoal/60 px-6 py-3 rounded-full border border-white/10 mb-10 backdrop-blur-md shadow-2xl">
-                <div className="flex -space-x-3">
-                  <img src="https://i.pravatar.cc/100?img=12" alt="avatar" className="w-10 h-10 rounded-full border-[3px] border-[#2A2A2A] object-cover" />
-                  <img src="https://i.pravatar.cc/100?img=11" alt="avatar" className="w-10 h-10 rounded-full border-[3px] border-[#2A2A2A] object-cover" />
-                  <img src="https://i.pravatar.cc/100?img=33" alt="avatar" className="w-10 h-10 rounded-full border-[3px] border-[#2A2A2A] object-cover" />
-                </div>
-                <div className="flex flex-col items-start drop-shadow">
-                  <div className="flex gap-[2px] mb-0.5">
-                    {/* Red stars matching the screenshot */}
-                    {[...Array(5)].map((_, i) => <Star key={i} className="w-3.5 h-3.5 text-[#E63946] fill-current drop-shadow-sm" />)}
-                  </div>
-                  <span className="text-[13px] font-bold text-white tracking-wide">470+ Happy Customers</span>
-                </div>
-              </div>
-
-              {/* White primary CTA button matching the screenshot */}
-              <button
-                onClick={() => { setCurrentPage('menu'); window.scrollTo(0, 0); }}
-                className="bg-white text-charcoal px-10 py-5 rounded-full font-bold text-lg hover:bg-cream hover:scale-105 transition-all shadow-xl cursor-pointer"
-              >
-                Explore Our Menu
-              </button>
-            </div>
-          </section>          {/* MENU TEASER — centered illustration + text + CTA */}
+          {/* MENU TEASER — centered illustration + text + CTA */}
           <section className="bg-white w-full py-20 md:py-28 border-t border-charcoal/10 gsap-fade-in">
             <div className="flex flex-col items-center text-center max-w-2xl mx-auto px-6 gsap-fade-in">
               {/* Centered illustration — 2× bigger */}

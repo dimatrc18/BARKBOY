@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Star } from 'lucide-react';
+
 
 const images = [
     '/images/hero-1.webp',
@@ -42,20 +42,7 @@ export default function HeroSlideshow({ onExploreClick, onBookClick }) {
                     Coffee worth <br className="hidden md:block" /> slowing down for
                 </h1>
 
-                {/* Social Proof Middle */}
-                <div className="flex items-center gap-4 bg-white/10 px-6 py-3 rounded-full border border-cream/20 mb-10 backdrop-blur-md shadow-xl">
-                    <div className="flex -space-x-3">
-                        {[1, 2, 3].map(i => (
-                            <img key={i} src={`https://i.pravatar.cc/100?img=${i + 15}`} alt="avatar" className="w-8 h-8 rounded-full border-2 border-transparent" />
-                        ))}
-                    </div>
-                    <div className="flex flex-col items-start drop-shadow">
-                        <div className="flex text-mustard">
-                            {[...Array(5)].map((_, i) => <Star key={i} className="w-3 h-3 fill-current" />)}
-                        </div>
-                        <span className="text-sm font-semibold text-cream">470+ Happy Customers</span>
-                    </div>
-                </div>
+
 
                 {/* Buttons Row */}
                 <div className="flex flex-col sm:flex-row items-center gap-4">
