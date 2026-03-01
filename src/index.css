@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@font-face {
+  font-family: 'GT Flexa';
+  src: url('https://www.stumptowncoffee.com/cdn/shop/t/421/assets/GT-Flexa-Standard-Regular.woff2') format('woff2'),
+    url('https://www.stumptowncoffee.com/cdn/shop/t/421/assets/GT-Flexa-Standard-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GT Flexa';
+  src: url('https://www.stumptowncoffee.com/cdn/shop/t/421/assets/GT-Flexa-Standard-Medium.woff2') format('woff2'),
+    url('https://www.stumptowncoffee.com/cdn/shop/t/421/assets/GT-Flexa-Standard-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Windsor';
+  src: url('https://www.stumptowncoffee.com/cdn/shop/t/421/assets/Windsor-Bold.woff2') format('woff2'),
+    url('https://www.stumptowncoffee.com/cdn/shop/t/421/assets/Windsor-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal font-sans antialiased overflow-x-hidden;
+    font-feature-settings: "kern";
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-variant-ligatures: normal;
+    letter-spacing: -0.01em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+    font-feature-settings: "kern";
+    letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+}
+
+/* Wavy divider pattern */
+.wavy-divider-sand {
+  width: 100%;
+  height: 48px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C60.25,29.98,124.75,69.58,197.68,79.54,238.9,85.15,280.9,70.52,321.39,56.44Z' fill='%23e9e9eb'%3E%3C/path%3E%3C/svg%3E");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: -47px;
+  position: relative;
+  z-index: 10;
+}
+
+.wavy-divider-cream {
+  width: 100%;
+  height: 48px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C60.25,29.98,124.75,69.58,197.68,79.54,238.9,85.15,280.9,70.52,321.39,56.44Z' fill='%23f6f5f3'%3E%3C/path%3E%3C/svg%3E");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: -47px;
+  position: relative;
+  z-index: 10;
+}
