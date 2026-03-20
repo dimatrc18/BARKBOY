@@ -8,61 +8,56 @@ const FloatingArt = ({ Icon, className }) => (
 export default function FullMenu() {
     const menuSections = [
         {
-            title: 'COFFEE',
+            title: 'HOT DRINKS',
             items: [
-                { name: 'Espresso', price: '2.6' },
-                { name: 'Espresso Macchiato', price: '3.3' },
-                { name: 'Double Espresso', price: '3.5' },
-                { name: 'Americano', price: '3.0' },
-                { name: 'Cappuccino', price: '4.3' },
-                { name: 'Cortado', price: '4.3' },
-                { name: 'Flat White', price: '4.8' },
-                { name: 'Cafe Latte', price: '4.5' },
-                { name: 'Filter (Batch Brew)', price: '4.0' },
-                { name: 'Cold Brew', price: '5.5' },
+                { name: 'Espresso', price: '€3.50' },
+                { name: 'Long Black', price: '€3.50' },
+                { name: 'Batch Brew', price: '€4.50' },
+                { name: 'Macchiato', price: '€4.00' },
+                { name: 'Cortado', price: '€4.00' },
+                { name: 'Cappuccino', price: '€4.20' },
+                { name: 'Flat White', price: '€4.75' },
+                { name: 'Latte', price: '€4.75' },
+                { name: 'Mocha', price: '€5.00' },
+                { name: 'Matcha Latte', price: '€5.00' },
+                { name: 'Chai Latte', price: '€5.00' },
+                { name: 'Golden Latte', price: '€5.00' },
+                { name: 'Hot Chocolate', price: '€5.00' },
+                { name: 'Extra Espresso Shot', price: '€1.00' },
+                { name: 'Oat or Coco', price: 'Free' },
+                { name: 'Loose Leaf Tea', price: '€4.25' },
+                { name: 'Moroccan Tea w. Mint', price: '€4.25' },
             ]
         },
         {
-            title: 'WARM DRINKS',
+            title: 'COLD DRINKS',
             items: [
-                { name: 'Hot Chocolate', price: '5.5' },
-                { name: 'Matcha Latte', price: '6.5' },
-                { name: 'Chai Latte (Oat milk)', price: '5.5' },
-                { name: 'Fresh Tea (Mint/Ginger)', price: '5.5' },
+                { name: 'Cold Brew', price: '€4.75' },
+                { name: 'Iced Americano', price: '€4.00' },
+                { name: 'Iced Latte', price: '€4.75' },
+                { name: 'Cold Brew Nitro', price: '€5.25' },
+                { name: 'Iced Matcha', price: '€5.00' },
+                { name: 'Espresso Tonic', price: '€5.00' },
+                { name: 'Orange Espresso', price: '€5.25' },
+                { name: 'Homemade Lemonade', price: '€5.50' },
+                { name: 'Fresh Juices', price: '€5.25' },
+                { name: 'Matcha Lemonade', price: '€6.00' },
+                { name: 'Make it a large cold drink', price: '+€2.00' },
+                { name: 'Slow Drip Beans of your choice', price: '...' },
             ]
         },
         {
-            title: 'ALL DAY FOOD',
+            title: 'BAKERY',
+            subtitle: 'FRESHLY MADE DAILY IN OUR BARKBOY BAKERY',
             items: [
-                { name: 'Viennoiserie / Pastries', price: '3.5' },
-                { name: 'Cookie', price: '3.5' },
-                { name: 'Pastel de Nata', price: '3.5' },
-                { name: 'Cake', price: '5.5' },
-                { name: 'Vegan Cake', price: '5.5' },
-                { name: 'Seasonal Tart', price: '6.0' },
-                { name: 'Roasted Almonds', price: '4.6' },
-                { name: 'Soup of the Day', price: '8.5' },
-            ]
-        },
-        {
-            title: 'SOFTS',
-            items: [
-                { name: 'Still Water', price: '2.6' },
-                { name: 'Sparkling Water', price: '2.6' },
-                { name: 'Tonic', price: '5.5' },
-                { name: 'Ginger Beer', price: '5.6' },
-                { name: 'Homemade Lemonade', price: '4.8' },
-                { name: 'Fresh Orange Juice', price: '5.5' },
-            ]
-        },
-        {
-            title: 'COCKTAILS',
-            items: [
-                { name: 'Espresso Martini', price: '9.9' },
-                { name: 'Irish Coffee', price: '9.0' },
-                { name: 'White Russian', price: '9.5' },
-                { name: 'Bloody Mary', price: '11.0' },
-                { name: 'Gin Tonic', price: '11.0' },
+                { name: 'Butter Croissant', price: '€3.00' },
+                { name: 'Cinnamon Bun', price: '€4.80' },
+                { name: 'Cardamom Bun', price: '€4.80' },
+                { name: 'Chocolate Bun', price: '€4.80' },
+                { name: 'Seasonal / Almond Bun', price: '€4.80' },
+                { name: 'Cookies', price: '€4.00' },
+                { name: 'Signature Chunky White Choc Cranberries', price: '€4.00' },
+                { name: 'Banana Pudding', price: '€5.50' },
             ]
         }
     ];
@@ -72,16 +67,21 @@ export default function FullMenu() {
 
             <div className="max-w-5xl mx-auto relative z-10 text-charcoal mt-8">
                 <h2 className="font-serif text-5xl md:text-6xl font-bold text-center mb-24 text-charcoal tracking-tight">
-                    Caffeine & Co. Menu
+                    BARKBOY Menu
                 </h2>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-20">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-20 mb-16">
                     {menuSections.map((section, idx) => (
-                        <div key={idx} className="gsap-fade-in w-full">
-                            <div className="flex justify-center mb-10">
+                        <div key={idx} className={`gsap-fade-in w-full ${section.title === 'BAKERY' ? 'md:col-span-2 md:w-1/2 md:mx-auto' : ''}`}>
+                            <div className="flex flex-col items-center justify-center mb-10">
                                 <h3 className="font-serif font-bold text-xl tracking-[0.2em] relative text-charcoal uppercase text-center inline-block">
                                     [ {section.title} ]
                                 </h3>
+                                {section.subtitle && (
+                                    <p className="font-bold text-sm tracking-widest text-charcoal uppercase text-center mt-3 bg-mustard/10 px-4 py-1.5 rounded-sm">
+                                        {section.subtitle}
+                                    </p>
+                                )}
                             </div>
 
                             <ul className="flex flex-col gap-4 font-sans">
@@ -95,6 +95,18 @@ export default function FullMenu() {
                             </ul>
                         </div>
                     ))}
+                </div>
+
+                <div className="text-center mt-20 pt-10 border-t border-charcoal/10 gsap-fade-in">
+                    <p className="font-bold text-xs tracking-widest font-sans text-charcoal bg-charcoal text-cream inline-block px-4 py-2 uppercase mb-3">
+                        #BITEMEBRUSSELS
+                    </p>
+                    <p className="text-sm tracking-widest text-charcoal uppercase font-bold">
+                        BRING YOUR OWN CUP MIN 5 PCT
+                    </p>
+                    <p className="text-sm tracking-widest text-charcoal uppercase font-bold mt-1">
+                        ALLERGEN INFO AVAILABLE
+                    </p>
                 </div>
             </div>
         </section>

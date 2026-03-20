@@ -60,7 +60,7 @@ export default function Careers() {
                 <div className="mb-32">
                     <div className="flex justify-center mb-16">
                         <h3 className="font-sans font-bold text-sm tracking-[0.2em] text-charcoal uppercase text-center">
-                            [ Why Caffeine & Co. ]
+                            [ Why BARKBOY ]
                         </h3>
                     </div>
 

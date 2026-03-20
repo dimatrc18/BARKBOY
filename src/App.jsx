@@ -157,12 +157,12 @@ export default function App() {
 
               <div className="flex flex-col gap-4">
                 {[
-                  { name: 'Espresso', price: '2.6' },
-                  { name: 'Flat White', price: '4.8' },
-                  { name: 'Matcha Latte', price: '6.5' },
-                  { name: 'Chai Latte (Oat milk)', price: '5.5' },
-                  { name: 'Pastel de Nata', price: '3.5' },
-                  { name: 'Carrot Cake', price: '4.0' },
+                  { name: 'Flat White', price: '€4.75' },
+                  { name: 'Matcha Latte', price: '€5.00' },
+                  { name: 'Cinnamon Bun', price: '€4.80' },
+                  { name: 'Cold Brew Nitro', price: '€5.25' },
+                  { name: 'Cortado', price: '€4.00' },
+                  { name: 'Banana Pudding', price: '€5.50' },
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-end w-full group relative z-30">
                     <span className="font-medium pr-3 text-[16px] font-sans text-charcoal group-hover:text-mustard transition-colors flex items-center gap-2">
@@ -200,8 +200,8 @@ export default function App() {
               {/* Image */}
               <div className="w-full md:w-[42%] flex-shrink-0">
                 <img
-                  src="/images/about-us-landing.webp"
-                  alt="Our café in the heart of Ixelles"
+                  src="/images/image-google-maps-1.jpg"
+                  alt="Our café in the heart of Brussels"
                   className="w-full h-[420px] md:h-[500px] object-cover rounded-[2rem] shadow-md"
                 />
               </div>
@@ -209,10 +209,10 @@ export default function App() {
               {/* Text */}
               <div className="flex-1">
                 <h2 className="font-serif text-4xl md:text-5xl font-bold text-charcoal mb-6 leading-tight">
-                  Specialty coffee in the heart of Ixelles
+                  Specialty coffee in the heart of Brussels
                 </h2>
                 <p className="text-charcoal/70 text-lg leading-relaxed mb-10">
-                  Come enjoy a delicious espresso or flat white on our sunny terrace, prepared by a professional barista. Not a coffee lover? Then be sure to try our tea, natural wine, and craft beer selection. We work with products we're proud of — local and intentional, wherever possible. You're very welcome.
+                  Come enjoy a delicious espresso or flat white on our sunny terrace, prepared by a professional barista. Not a coffee lover? Then be sure to try our homemade lemonade, fresh juices, and daily baked buns. We work with products we're proud of — local and intentional, wherever possible. You're very welcome.
                 </p>
                 <button
                   onClick={() => { setCurrentPage('story'); window.scrollTo(0, 0); }}
@@ -239,7 +239,7 @@ export default function App() {
 
               {/* Large serif headline */}
               <h2 className="font-serif text-4xl md:text-5xl font-bold text-charcoal mb-3 leading-tight">
-                Coffee. Wine. Evenings worth staying for.
+                Coffee. Bakery. Moments worth staying for.
               </h2>
               <p className="text-charcoal/60 text-xl mb-10">Reserve your table.</p>
 
@@ -270,7 +270,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-6">
-              <h1 style={{ fontFamily: "'The Season', serif" }} className="text-2xl font-bold tracking-tight text-cream">Caffeine & Co.</h1>
+              <h1 style={{ fontFamily: "'The Season', serif" }} className="text-2xl font-bold tracking-tight text-cream">BARKBOY</h1>
             </div>
             <p className="text-cream/60 leading-relaxed mb-8 max-w-sm">
               A sanctuary for coffee lovers, dreamers, and early risers.
@@ -280,9 +280,9 @@ export default function App() {
           <div>
             <h4 className="font-bold mb-6 text-cream">Find Us</h4>
             <ul className="space-y-4 text-sm text-cream/60">
-              <li className="flex gap-2 items-start"><MapPin className="w-4 h-4 mt-0.5 text-mustard" /> Chaussée de Wavre 42, 1050 Ixelles</li>
-              <li className="flex gap-2 items-center"><Phone className="w-4 h-4 text-mustard" /> +32 12 34 54 511</li>
-              <li className="flex gap-2 items-center"><Mail className="w-4 h-4 text-mustard" /> hello@caffeine.co</li>
+              <li className="flex gap-2 items-start"><MapPin className="w-4 h-4 mt-0.5 text-mustard" /> Rue de l'Enseignement 20, 1000 Bruxelles</li>
+              <li className="flex gap-2 items-start"><MapPin className="w-4 h-4 mt-0.5 text-mustard" /> Cantersteen 55, 1000 Bruxelles</li>
+              <li className="flex gap-2 items-center"><Phone className="w-4 h-4 text-mustard" /> +320000000</li>
             </ul>
           </div>
 
@@ -299,15 +299,21 @@ export default function App() {
           <div>
             <h4 className="font-bold mb-6 text-cream">Hours</h4>
             <ul className="space-y-4 text-sm text-cream/60">
-              <li className="flex justify-between border-b border-cream/10 pb-2"><span>Mon - Fri</span> <span>7:00 - 19:00</span></li>
-              <li className="flex justify-between border-b border-cream/10 pb-2"><span>Saturday</span> <span>8:00 - 20:00</span></li>
-              <li className="flex justify-between border-b border-cream/10 pb-2"><span>Sunday</span> <span>8:00 - 17:00</span></li>
+              <li className="flex justify-between border-b border-cream/10 pb-2 flex-col gap-1">
+                <span className="font-bold text-cream">Enseignement 20</span>
+                <span className="flex justify-between">Mon-Fri <span>8:00 - 18:00</span></span>
+                <span className="flex justify-between">Sat-Sun <span>8:00 - 19:00</span></span>
+              </li>
+              <li className="flex justify-between border-b border-cream/10 pb-2 flex-col gap-1 mt-2">
+                <span className="font-bold text-cream">Cantersteen 55</span>
+                <span className="flex justify-between">Mon-Sun <span>8:00 - 19:00</span></span>
+              </li>
             </ul>
           </div>
         </div>
 
         <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-cream/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-cream/40">
-          <p>© {new Date().getFullYear()} Caffeine & Co. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} BARKBOY. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-mustard transition-colors">Instagram</a>
             <a href="#" className="hover:text-mustard transition-colors">Twitter</a>

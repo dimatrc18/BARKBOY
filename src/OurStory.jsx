@@ -63,9 +63,10 @@ const faqs = [
         question: "Find Us",
         answer: (
             <span>
-                Rue des Brasseurs 21, 1050 Ixelles, Brussels<br />
+                Rue de l'Enseignement 20, 1000 Bruxelles<br />
+                Cantersteen 55, 1000 Bruxelles<br />
                 <a
-                    href="https://maps.google.com/?q=Rue+des+Brasseurs+21,+1050+Ixelles,+Brussels"
+                    href="https://maps.google.com/?q=BARKBOY+Brussels"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-mustard underline underline-offset-2 mt-1"
@@ -79,10 +80,11 @@ const faqs = [
         question: "Opening Hours",
         answer: (
             <span>
-                <strong className="block mb-1">Bar & Coffee</strong>
-                Monday – Friday: 7am – 7pm<br />
-                Saturday: 8am – 8pm<br />
-                Sunday: 8am – 5pm
+                <strong className="block mb-1">Enseignement 20</strong>
+                Mon-Fri: 8am - 6pm<br />
+                Sat-Sun: 8am - 7pm<br /><br />
+                <strong className="block mb-1">Cantersteen 55</strong>
+                Mon-Sun: 8am - 7pm
             </span>
         ),
     },
@@ -102,7 +104,7 @@ const faqs = [
         answer: (
             <span>
                 Walk-ins are always welcome.<br /><br />
-                However — if you're planning to visit on a sunny evening, a weekend afternoon, or during terrace season, we strongly recommend reserving a table. Ixelles fills up fast, and so do we.<br /><br />
+                However — if you're planning to visit on a sunny evening, a weekend afternoon, or during terrace season, we strongly recommend reserving a table. Brussels fills up fast, and so do we.<br /><br />
                 Groups of 6+ are kindly asked to book in advance.
             </span>
         ),
@@ -114,7 +116,7 @@ const faqs = [
                 Live acoustic sessions and community evenings throughout the year.<br />
                 Follow us on Instagram for upcoming dates.<br /><br />
                 Are you a musician, artist, or creative soul?<br />
-                Let's collaborate: <a href="mailto:hello@yourcafe.be" className="text-mustard underline underline-offset-2">hello@yourcafe.be</a>
+                Let's collaborate!
             </span>
         ),
     },
@@ -161,10 +163,10 @@ export default function OurStory({ onNavigate }) {
                         Why We Exist
                     </h1>
                     <p className="text-lg text-charcoal/70 leading-relaxed mb-5 max-w-2xl mx-auto">
-                        In the heart of Ixelles, we built a café for people who believe coffee deserves time.
+                        In the heart of Brussels, we built a café for people who believe coffee deserves time.
                     </p>
                     <p className="text-lg text-charcoal/70 leading-relaxed mb-5 max-w-2xl mx-auto">
-                        We work with trusted producers, roast in small batches, and focus on flavors that tell a story — from bright, fruit-forward filters to rich, chocolatey espressos. Everything we serve, from specialty coffee to natural wine and craft beer, is chosen with intention.
+                        We work with trusted producers, roast in small batches, and focus on flavors that tell a story — from bright, fruit-forward filters to rich, chocolatey espressos. Everything we serve, from specialty coffee to our daily baked buns and homemade lemonades, is chosen with intention.
                     </p>
                     <p className="text-lg text-charcoal/70 leading-relaxed max-w-2xl mx-auto">
                         Come slow down with us.

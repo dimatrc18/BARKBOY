@@ -49,7 +49,7 @@ export function NavBar({ items, className, activeTab, setActiveTab, onLogoClick,
                             isDarkTheme ? "text-white" : "text-[#182B28]"
                         )}
                     >
-                        Caffeine & Co.
+                        BARKBOY
                     </h1>
                 </button>
             </div>

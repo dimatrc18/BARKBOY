@@ -3,13 +3,13 @@ import { ChevronLeft, ChevronRight, Clock, Users, MapPin, CheckCircle, Pencil } 
 
 // ─── Café hours (0=Sun … 6=Sat) ──────────────────────────────────────────────
 const CAFE_HOURS = {
-    1: { open: 7, close: 19 },
-    2: { open: 7, close: 19 },
-    3: { open: 7, close: 19 },
-    4: { open: 7, close: 19 },
-    5: { open: 7, close: 19 },
-    6: { open: 8, close: 20 },
-    0: { open: 8, close: 17 },
+    1: { open: 8, close: 19 },
+    2: { open: 8, close: 19 },
+    3: { open: 8, close: 19 },
+    4: { open: 8, close: 19 },
+    5: { open: 8, close: 19 },
+    6: { open: 8, close: 19 },
+    0: { open: 8, close: 19 },
 };
 
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
@@ -169,7 +169,7 @@ export default function Booking() {
                         <Users className="w-4 h-4 text-mustard" />{guests} {guests === 1 ? 'guest' : 'guests'}
                     </p>
                     <p className="flex items-center gap-2 text-charcoal font-medium">
-                        <MapPin className="w-4 h-4 text-mustard" />Caffeine & Co., Ixelles
+                        <MapPin className="w-4 h-4 text-mustard" />BARKBOY, Brussels
                     </p>
                 </div>
 
@@ -349,13 +349,15 @@ export default function Booking() {
                 {/* Café info below — always visible */}
                 {step !== 'form' && (
                     <div className="mt-8 flex flex-col sm:flex-row gap-4 text-sm text-charcoal/50">
-                        <div className="flex items-start gap-2">
-                            <MapPin className="w-4 h-4 text-mustard mt-0.5 flex-shrink-0" />
-                            <span>Chaussée de Wavre 42, Ixelles</span>
-                        </div>
-                        <div className="flex items-start gap-2">
-                            <Clock className="w-4 h-4 text-mustard mt-0.5 flex-shrink-0" />
-                            <span>Mon–Fri 7–19 · Sat 8–20 · Sun 8–17</span>
+                        <div className="flex flex-col gap-2">
+                            <div className="flex items-start gap-2">
+                                <MapPin className="w-4 h-4 text-mustard mt-0.5 flex-shrink-0" />
+                                <span>Rue de l'Enseignement 20 (Mon-Fri 8-18 · Sat-Sun 8-19)</span>
+                            </div>
+                            <div className="flex items-start gap-2">
+                                <MapPin className="w-4 h-4 text-mustard mt-0.5 flex-shrink-0" />
+                                <span>Cantersteen 55 (Mon-Sun 8-19)</span>
+                            </div>
                         </div>
                     </div>
                 )}

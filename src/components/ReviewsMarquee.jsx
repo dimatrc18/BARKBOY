@@ -1,16 +1,14 @@
 import React, { useRef } from 'react';
 
 const reviews = [
-    { name: 'Sophie De Smet', text: 'Such a cozy place in Ixelles. The flat white was perfect and the terrace is amazing on sunny days.' },
-    { name: 'Thomas Vermeulen', text: 'Great specialty coffee and really friendly staff. You can tell they care about quality.' },
-    { name: 'Marie Dubois', text: 'I love coming here in the morning before work. Calm atmosphere and excellent espresso.' },
-    { name: 'Luca Rossi', text: "Best cappuccino I've had in Brussels so far. Warm vibe and beautiful interior." },
-    { name: 'Noor El Amrani', text: 'A lovely spot to meet friends. The pastries and coffee are both delicious.' },
-    { name: 'Julien Lefèvre', text: 'You feel welcome the moment you walk in. Good music, good coffee, good energy.' },
-    { name: 'Emily Johnson', text: 'I stopped by while visiting Brussels and ended up coming back three times. Highly recommend.' },
-    { name: 'Arnaud Peeters', text: 'Perfect place to work for a few hours. Great filter coffee and relaxed atmosphere.' },
-    { name: 'Sofia Martinez', text: 'The terrace in the evening is such a vibe. Coffee during the day, wine at night — love it.' },
-    { name: 'Youssef Benali', text: 'Quality beans, smooth espresso, and super kind staff. One of my favorite cafés in Ixelles.' },
+    { name: 'Unknown', text: 'Perfect spot to grab breakfast. We visited this coffee shop on most days during our city break and would recommend. They offer a good selection of drinks including earl grey tea and also your choice of buns including chocolate, cinnamon and almond. Prices are fair with good value for money. Indoor and outdoor seating available and also takeout. Big shout out the lovely staff who are friendly and welcoming and make this charming place what it is!' },
+    { name: 'Wendy', text: 'Lovely aesthetic spot for a coffee and bun! I tried the cardamom bun and it was delicious. The man who served me (he seemed like the owner) was really friendly and accommodating! Would definitely recommend for a nice break from the city :)' },
+    { name: 'Julia', text: 'Delicious coffee, matcha, chai and their chocolate bun is to die for! Their iced drink cans are also very fun. …' },
+    { name: 'Lia', text: 'Honestly some of the very best cinnamon buns I have ever tried and one of my favorite coffee spots in Brussels! All the staff is super kind and welcoming, the coffee is fantastic and the …' },
+    { name: 'Yu-Ching (Frances)', text: 'Coffee is very professional. Nice match latte too. Went here twice in two days. Cold drinks with a can style cup. Cool design cool people and place. Recommend it for tourists. The chocolate bun and cinnamon bun were also really delicious 🤤 …' },
+    { name: 'David Utrera', text: 'This is the best coffee shop we found while visiting Brussels from the US. After discovering it, we went there almost every day of our trip. …' },
+    { name: 'Matthew Harvie', text: 'Fantastic coffee and the lemonade is absolutely fantastic, I highly recommend it. Their cinnamon bun was also delicious. The staff were very friendly and helpful and a credit to the shop too. If you are in Brussels I highly recommend a visit here for the coffee. Fantastic.' },
+    { name: 'mols', text: 'Really cute place with the best matcha in Brussels. Recommended take out, but has a terrace seating' },
 ];
 
 const allReviews = [...reviews, ...reviews];
